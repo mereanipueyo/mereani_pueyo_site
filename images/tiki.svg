@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 120 160">
+  <!-- Illustration décorative stylisée -->
+  <path d="M20 25 Q60 5 100 25 L100 130
+           Q60 155 20 130 Z"
+        fill="#b9683f" stroke="#f6d6a6" stroke-width="4"/>
+
+  <!-- Front -->
+  <path d="M35 36 L60 27 L85 36
+           M40 45 L60 38 L80 45"
+        fill="none" stroke="#f6d6a6" stroke-width="5"/>
+
+  <!-- Yeux et sourcils -->
+  <path d="M30 55 L52 61 M90 55 L68 61"
+        stroke="#3f2923" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="43" cy="70" rx="9" ry="6" fill="#3f2923"/>
+  <ellipse cx="77" cy="70" rx="9" ry="6" fill="#3f2923"/>
+
+  <!-- Nez -->
+  <path d="M60 66 L53 92 L67 92 Z" fill="#3f2923"/>
+
+  <!-- Bouche -->
+  <path d="M35 107 Q60 98 85 107 L80 126
+           Q60 135 40 126 Z"
+        fill="#3f2923" stroke="#f6d6a6" stroke-width="3"/>
+  <path d="M45 108 L45 126 M55 105 L55 130
+           M65 105 L65 130 M75 108 L75 126"
+        stroke="#f6d6a6" stroke-width="3"/>
+
+  <!-- Motifs latéraux -->
+  <path d="M25 80 L32 87 L25 94 M95 80 L88 87 L95 94"
+        fill="none" stroke="#f6d6a6" stroke-width="3"/>
+</svg>
